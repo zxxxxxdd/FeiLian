@@ -1,0 +1,27 @@
+# 绯镰 · 第一章
+
+Windows x64 动作游戏试玩版。守住长桥，升到 3 级后选择赤翼、镜狱或葬镰，迎战三位首领。章末的选择由你决定。
+
+## 下载与启动
+
+**[下载 4.0.27 试玩包 · Windows x64](https://github.com/zxxxxxdd/FeiLian/releases/download/v4.0.27/FeiLian-4027-Windows.zip)**　约 301 MiB　·　[查看版本说明](https://github.com/zxxxxxdd/FeiLian/releases/tag/v4.0.27)
+
+1. 下载 `FeiLian-4027-Windows.zip`，完整解压。
+2. 打开 `FeiLian-4027` 文件夹，双击 `FeiLian.exe`。无需安装 Godot。
+3. 按回车或点击「开始战斗」。游戏内按 F1 查看战斗手册。
+
+网页上的 **Code → Download ZIP** 只包含仓库说明。请使用上方的试玩包链接。
+
+## 默认操作
+
+| 按键 | 操作 |
+| --- | --- |
+| A / D、鼠标 | 移动、瞄准 |
+| 左键 / 右键 | 远攻 / 近战，长按蓄力 |
+| Q / E | 按住防御 / 闪避 |
+| Shift / R | 职业位移 / 职业能力 |
+| 空格 | 终结技 |
+| Esc / O | 暂停 / 设置 |
+| F6 | 打开曲库 |
+
+本章没有中途续战，返回标题会结束本局。更多操作见压缩包内的《开始游戏.txt》。引擎、字体、音乐和音效的署名与许可说明随包附上。
