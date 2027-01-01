@@ -4,6 +4,8 @@ Windows x64 动作游戏试玩版。守住长桥，升到 3 级后选择赤翼�
 
 **[下载 4.0.27 试玩包 · Windows x64](https://github.com/zxxxxxdd/FeiLian/releases/download/v4.0.27/FeiLian-4027-Windows.zip)**　约 301 MiB　·　[查看版本说明](https://github.com/zxxxxxdd/FeiLian/releases/tag/v4.0.27)
 
+**[前往 TapTap PC 下载《绯镰》](https://tap.cn/tA7vDebp)**（自愿选择，不会自动下载）
+
 ### 《绯镰》实机演示 · 1 分 05 秒
 
 跟着指尖的红蝶翻开人物札记，切到曲库，再看看赤翼、镜狱和葬镰的战斗手册。
